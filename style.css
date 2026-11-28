@@ -1,0 +1,1147 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #071116;
+  background-image: url("images/bat-background.png");
+  background-repeat: repeat;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.site-header {
+  width: 92%;
+  max-width: 1200px;
+  min-height: 68px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  border-bottom: 1px solid #26343a;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 19px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.brand-mark-image {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+.brand-mark,
+.team-badge {
+  display: inline-flex;
+  width: 34px;
+  height: 34px;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  color: #ffffff;
+  font-family: Georgia, serif;
+  font-size: 22px;
+}
+
+.main-nav,
+.footer-nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.main-nav a,
+.footer-nav a {
+  color: #c4cbd0;
+  font-size: 14px;
+}
+
+.main-nav a:hover,
+.main-nav a.active,
+.footer-nav a:hover {
+  color: #ffffff;
+}
+
+.main-nav a.active {
+  border-bottom: 2px solid #1686d9;
+  padding-bottom: 7px;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 20px;
+  border: 1px solid #1686d9;
+  border-radius: 4px;
+  background-color: #0867ad;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: bold;
+  text-align: center;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.button:hover {
+  background-color: #0c7dcc;
+  transform: translateY(-2px);
+}
+
+.button-small {
+  padding: 9px 15px;
+}
+
+.button-outline {
+  background-color: transparent;
+}
+
+.button-yellow {
+  border-color: #f2e900;
+  background-color: #f2e900;
+  color: #071116;
+}
+
+.button-yellow:hover {
+  background-color: #fff84a;
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.home-hero,
+.page-hero {
+  width: 92%;
+  max-width: 1200px;
+  margin: 46px auto 70px;
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+
+.home-hero {
+  min-height: 420px;
+}
+
+.home-cover {
+  width: 92%;
+  max-width: 1200px;
+  margin: 22px auto 42px;
+}
+
+.home-cover img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.home-hero,
+.page-hero,
+.ticket-hero,
+.contact-hero {
+  background-color: #071116;
+  background-image: url("images/bat-background.png");
+}
+
+.hero-copy,
+.page-hero > div {
+  padding: 18px;
+  background-color: #071116;
+  background-image: url("images/bat-background.png");
+}
+
+.hero-copy,
+.page-hero > div {
+  max-width: 500px;
+  flex: 1;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 18px;
+  font-size: 64px;
+  line-height: 1.02;
+}
+
+h2 {
+  margin-bottom: 14px;
+  font-size: 40px;
+  line-height: 1.15;
+}
+
+h3 {
+  margin-bottom: 8px;
+  font-size: 20px;
+}
+
+.hero-copy > p:not(.eyebrow),
+.page-hero > div > p:not(.eyebrow) {
+  max-width: 460px;
+  color: #c4cbd0;
+}
+
+.eyebrow {
+  margin-bottom: 10px;
+  color: #63baff;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.hero-image {
+  width: 100%;
+  min-height: 280px;
+  max-height: 440px;
+  flex: 1;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.match-panel,
+.blue-banner {
+  width: 92%;
+  max-width: 1200px;
+  margin: 0 auto 72px;
+  padding: 28px 34px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  border-radius: 6px;
+  background-color: #071116;
+  background-image: url("images/bat-background.png");
+  border: 1px solid #173b56;
+}
+
+.match-panel h2,
+.blue-banner h2 {
+  margin-bottom: 6px;
+}
+
+.match-panel p:last-child,
+.blue-banner p:last-child {
+  margin-bottom: 0;
+  color: #d3e2ec;
+}
+
+.blue-text {
+  color: #66baff;
+}
+
+.content-section {
+  width: 92%;
+  max-width: 1200px;
+  margin: 0 auto 76px;
+}
+
+.section-heading {
+  margin-bottom: 26px;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.section-heading > p {
+  margin-bottom: 8px;
+  color: #c4cbd0;
+}
+
+.text-link {
+  color: #77c4ff;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.text-link:hover {
+  color: #ffffff;
+}
+
+.card-grid,
+.ticket-grid,
+.product-grid,
+.stat-grid,
+.player-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.feature-card,
+.ticket-card,
+.product-card,
+.stat-card,
+.player-card {
+  flex: 1 1 250px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.feature-card:hover,
+.ticket-card:hover,
+.product-card:hover,
+.stat-card:hover,
+.player-card:hover {
+  border-color: #1686d9;
+  transform: translateY(-4px);
+}
+
+.feature-card {
+  flex-basis: 400px;
+}
+
+.feature-card,
+.ticket-card,
+.product-card,
+.stat-card {
+  overflow: hidden;
+  border: 1px solid #263b47;
+  border-radius: 6px;
+  background-color: #0a1116;
+  background-image: url("images/bat-background.png");
+}
+
+.feature-card img,
+.ticket-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.card-copy {
+  padding: 22px;
+}
+
+.card-copy > p:not(.eyebrow) {
+  color: #c4cbd0;
+}
+
+.card-copy .text-link {
+  display: inline-block;
+  margin-top: 6px;
+}
+
+.blue-banner {
+  margin-bottom: 76px;
+}
+
+.page-hero {
+  min-height: 360px;
+}
+
+.maradona-video-section {
+  animation: fade-in 0.7s ease-out both;
+}
+
+.video-frame {
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid #18384c;
+  background-color: #000000;
+}
+
+.video-frame iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
+
+.video-credit {
+  margin: 8px 0 0;
+  color: #9daab1;
+  font-size: 12px;
+}
+
+.video-credit a {
+  color: #77c4ff;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.two-column {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+
+.two-column > div,
+.two-column > img {
+  flex: 1;
+}
+
+.two-column p:not(.eyebrow) {
+  color: #c4cbd0;
+}
+
+.two-column .button {
+  margin-top: 12px;
+}
+
+.rounded-image {
+  width: 100%;
+  height: 360px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.club-gallery {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.club-gallery .rounded-image {
+  flex: 2;
+}
+
+.club-poster {
+  width: 28%;
+  height: 360px;
+  object-fit: cover;
+}
+
+.stat-card {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.stat-card strong {
+  color: #67baff;
+  font-size: 26px;
+}
+
+.stat-card span {
+  color: #c4cbd0;
+}
+
+.ticket-hero {
+  width: 92%;
+  max-width: 1200px;
+  margin: 26px auto 34px;
+  padding: 24px;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.match-score {
+  max-width: 650px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.team {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.team img {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+}
+
+.napoli-badge {
+  background-color: #0876c9;
+}
+
+.score {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.score small {
+  color: #c4cbd0;
+  font-size: 12px;
+  font-weight: normal;
+}
+
+.ticket-card {
+  display: flex;
+  flex-direction: column;
+  border-color: #d7d100;
+}
+
+.ticket-card .card-copy {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.ticket-card ul {
+  padding-left: 20px;
+  color: #c4cbd0;
+}
+
+.button-full {
+  width: 100%;
+  margin-top: auto;
+}
+
+.highlighted-card {
+  border-color: #e6de00;
+}
+
+.shop-hero {
+  background-color: #071116;
+  background-image: url("images/bat-background.png");
+  padding: 34px;
+  border-radius: 6px;
+}
+
+.shop-hero .hero-image {
+  object-fit: contain;
+}
+
+.product-card {
+  padding: 14px;
+}
+
+.player-card {
+  padding: 12px;
+  border: 1px solid #263b47;
+  background-color: #075b96;
+  background-image: url("images/bat-background.png");
+  text-align: center;
+}
+
+.player-card__portrait {
+  position: relative;
+  width: 100%;
+  height: 250px;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.player-card__portrait::before {
+  position: absolute;
+  bottom: 8px;
+  width: 205px;
+  height: 205px;
+  border-radius: 50%;
+  border: 1px solid #e8df00;
+  background: radial-gradient(circle at 40% 32%, #23485d, #102d3a 70%, #071116);
+  content: "";
+}
+
+.player-card__portrait img {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.player-card__stats {
+  margin: 8px 0 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.player-card__stats div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.player-card__stats dt {
+  color: #ffffff;
+  font-size: 11px;
+}
+
+.player-card__stats dd {
+  width: 19px;
+  height: 19px;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #e8df00;
+  border-radius: 50%;
+  background: #071116;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.player-card h3 {
+  margin-bottom: 6px;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+.player-card p {
+  margin-bottom: 6px;
+  color: #c4cbd0;
+  font-size: 13px;
+}
+
+.product-card img {
+  width: 100%;
+  height: 250px;
+  border-radius: 4px;
+  background-color: #071116;
+  object-fit: contain;
+}
+
+.product-card > h3,
+.product-card > p {
+  margin: 10px 0;
+  text-align: center;
+}
+
+.product-card > p {
+  color: #e8df00;
+}
+
+.product-info {
+  min-height: 90px;
+  padding: 18px 2px 12px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.product-info h3 {
+  font-size: 17px;
+}
+
+.product-info p {
+  margin-bottom: 0;
+  color: #c4cbd0;
+  font-size: 13px;
+}
+
+.product-info strong {
+  color: #f2e900;
+}
+
+.product-card .button {
+  margin-top: 4px;
+}
+
+.shop-callout {
+  width: 92%;
+  max-width: 1200px;
+  margin: 0 auto 76px;
+  padding: 28px;
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  background-color: #071116;
+  background-image: url("images/bat-background.png");
+}
+
+.shop-callout > div {
+  flex: 1;
+}
+
+.shop-callout img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.extra-shirts {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+}
+
+.extra-shirts img {
+  width: 30%;
+  height: 250px;
+  object-fit: contain;
+}
+
+.footer-sponsors {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.footer-sponsors img {
+  width: 52px;
+  height: 26px;
+  object-fit: contain;
+}
+
+.sponsors img {
+  width: 110px;
+  height: 58px;
+  object-fit: contain;
+}
+
+.sponsors {
+  width: 92%;
+  max-width: 1200px;
+  margin: 0 auto 60px;
+  padding: 20px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #26343a;
+}
+
+.sponsor-lete {
+  color: #f2444a;
+  font-family: Georgia, serif;
+  font-size: 46px;
+  font-style: italic;
+}
+
+.sponsor-ea {
+  font-size: 42px;
+  font-style: italic;
+}
+
+.contact-hero {
+  position: relative;
+  width: 92%;
+  max-width: 1200px;
+  min-height: 390px;
+  margin: 46px auto 70px;
+  overflow: hidden;
+  border-radius: 6px;
+  background-color: #071116;
+  background-image: url("images/bat-background.png");
+}
+
+.contact-hero img {
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+  opacity: 0.6;
+}
+
+.contact-hero-copy {
+  position: absolute;
+  top: 50%;
+  left: 7%;
+  max-width: 470px;
+  transform: translateY(-50%);
+}
+
+.contact-layout {
+  display: flex;
+  gap: 64px;
+}
+
+.contact-info,
+.contact-form {
+  flex: 1;
+}
+
+.contact-info > p:not(.eyebrow) {
+  color: #c4cbd0;
+}
+
+.contact-detail {
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.contact-detail span {
+  color: #c4cbd0;
+}
+
+.contact-form {
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border: 1px solid #263b47;
+  border-radius: 6px;
+  background-color: #0a1116;
+  background-image: url("images/bat-background.png");
+}
+
+.contact-form label {
+  margin-top: 8px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #42535d;
+  border-radius: 4px;
+  background-color: #071116;
+  color: #ffffff;
+  font: inherit;
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form button {
+  margin-top: 12px;
+  cursor: pointer;
+}
+
+.site-footer {
+  width: 92%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px 0 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-top: 1px solid #26343a;
+  text-align: center;
+}
+
+.site-footer__nav {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.site-footer__nav > a:not(.site-footer__crest) {
+  color: #c4cbd0;
+  font-size: 12px;
+}
+
+.site-footer__nav > a:not(.site-footer__crest):hover {
+  color: #ffffff;
+}
+
+.site-footer__crest {
+  width: 36px;
+  height: 36px;
+  flex: 0 0 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: #ffffff;
+}
+
+.site-footer__crest img {
+  width: 29px;
+  height: 29px;
+  object-fit: contain;
+}
+
+.site-footer__socials {
+  margin: 26px 0 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.site-footer__socials a {
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+}
+
+.site-footer__socials svg {
+  width: 15px;
+  height: 15px;
+  fill: currentColor;
+}
+
+.site-footer__socials a:nth-child(2) svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+}
+
+.site-footer__social-dot {
+  fill: currentColor;
+  stroke: none;
+}
+
+.site-footer__copyright {
+  margin: 0;
+  color: #9daab1;
+  font-size: 11px;
+}
+
+.footer-nav {
+  gap: 16px;
+}
+
+.footer-nav a {
+  font-size: 12px;
+}
+
+.matchday-card {
+  width: 92%;
+  max-width: 1200px;
+  margin: 0 auto 76px;
+  padding: 28px 34px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  border: 1px solid rgba(22, 134, 217, 0.45);
+  border-radius: 8px;
+  background: linear-gradient(110deg, #0a1116 10%, #082b43 100%);
+}
+
+.matchday-card__intro h2 {
+  margin: 0;
+  font-size: 30px;
+  line-height: 1.15;
+}
+
+.matchday-card__intro .eyebrow {
+  margin: 0 0 8px;
+}
+
+.matchday-card__fixture {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.matchday-card__team {
+  min-width: 74px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.matchday-card__team img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.matchday-card__versus {
+  color: #c4cbd0;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.matchday-card__link {
+  white-space: nowrap;
+}
+
+.matchday-card__link span {
+  margin-left: 8px;
+}
+
+@media (max-width: 800px) {
+  h1 {
+    font-size: 52px;
+  }
+
+  h2 {
+    font-size: 34px;
+  }
+
+  .site-header {
+    gap: 12px;
+  }
+
+  .home-cover {
+    margin-top: 18px;
+  }
+
+  .main-nav {
+    gap: 12px;
+  }
+
+  .main-nav a {
+    font-size: 12px;
+  }
+
+  .home-hero,
+  .page-hero,
+  .two-column,
+  .contact-layout,
+  .shop-callout {
+    flex-direction: column;
+  }
+
+  .club-gallery {
+    width: 100%;
+  }
+
+  .home-hero,
+  .page-hero {
+    gap: 28px;
+  }
+
+  .site-footer {
+    flex-wrap: wrap;
+  }
+
+  .site-footer__nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px 22px;
+  }
+}
+
+@media (max-width: 800px) {
+  .matchday-card {
+    flex-wrap: wrap;
+    padding: 24px;
+  }
+
+  .matchday-card__intro {
+    width: 100%;
+  }
+}
+
+@media (max-width: 520px) {
+  h1 {
+    font-size: 42px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      scroll-behavior: auto;
+      animation-duration: 0.01ms;
+      animation-iteration-count: 1;
+      transition-duration: 0.01ms;
+    }
+  }
+
+  h2 {
+    font-size: 30px;
+  }
+
+  .main-nav a {
+    font-size: 12px;
+  }
+
+  .site-header {
+    padding: 14px 0;
+    flex-wrap: wrap;
+  }
+
+  .main-nav {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .site-header > .button {
+    padding: 8px 10px;
+  }
+
+  .card-grid,
+  .ticket-grid,
+  .product-grid,
+  .stat-grid,
+  .player-grid {
+    flex-direction: column;
+  }
+
+  .match-panel,
+  .blue-banner,
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .ticket-hero,
+  .shop-hero {
+    padding: 26px 18px;
+  }
+
+  .match-score {
+    gap: 10px;
+  }
+
+  .team {
+    flex-direction: column;
+    font-size: 13px;
+  }
+
+  .score {
+    font-size: 19px;
+  }
+
+  .score small {
+    max-width: 110px;
+  }
+
+  .site-footer {
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .site-footer__nav {
+    gap: 14px;
+  }
+
+  .site-footer__copyright {
+    max-width: 290px;
+    line-height: 1.6;
+  }
+
+  .extra-shirts img {
+    height: 180px;
+  }
+}
